@@ -1,5 +1,5 @@
 Welcome to the SoftwareEngineeringI wiki!
 
-Präsentationsschicht: 
-Domänenschicht:
+Präsentationsschicht: <br>
+Domänenschicht: <br>
 Datenzugriffsschicht:  
