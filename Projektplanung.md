@@ -1,1 +1,1 @@
-Lorem Ipsum
+Unsere Heranehensweise war es, möglichst schnell ein Walking Skeleton auf die Beine zu stellen mit genau den Eigenschaften, die von der Aufgabenstellung gefordert sind. Danach ging es darum noch ein paar Features einzubauen, welche nicht gefordert sind, das Programm aber deutlich besser und benutzerfreundlicher machen. Der Code wurde nach dem Walking Skeleton auch noch schöner und übersichtlicher gestaltet um weitere Features in neueren Versionen besser einbauen zu können.
