@@ -1,1 +1,3 @@
-Lorem ipsum
+Version 1.0
+Die Version 1.0 ist das "Walking Skeleton" des Projekts. Das Ziel war es, ein funktionierendes Programm auf die Beine zu stellen, welches genau das kann, was von der Aufgabenstellung gefordert wurde. Nicht mehr und nicht weniger. Einen kleinen Unterschied gibt es allerdings: Es wird auf der Seite der Bezirke immer nur ein Bezirk zur gleichen Zeit angezeigt, welchen man in einer Combobox zur Laufzeit de Programms auswählen kann. Dadurch ist die Darstellung übersichtlicher.
+Ansonsten sind die Funktionen genau wie von der Aufgabenstellung gefordert: Die Daten werden von strukturierten Dateien eingelesen, die Stimmen werden ausgezählt, der prozentuale Stimmanteil der Kanditaten wird berechnet und die Ergebnisse werden absteigend sortiert angezeigt.
