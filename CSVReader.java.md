@@ -35,4 +35,5 @@ Name2;Votes
 ...
 
 
-Rückgabewert der getData() veranschlaulicht:
+# Rückgabewert der getData() veranschlaulicht:
+![](https://github.com/DrBackmischung/SoftwareEngineeringI/blob/feature/Marcel/Unbenannt.PNG)
