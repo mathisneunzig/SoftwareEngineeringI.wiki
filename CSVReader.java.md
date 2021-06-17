@@ -1,12 +1,19 @@
 # Verwendete Bibliotheken:
 
 java.io.BufferedReader
+
 java.io.File
+
 java.io.FileNotFoundException
+
 java.io.FileReader
+
 java.io.IOException
+
 java.util.ArrayList
+
 de.wwi2020seb.softwareengineering.gruppe7.datamodels.ResultList
+
 de.wwi2020seb.softwareengineering.gruppe7.datamodels.ResultMap
 
 # Funktion:
